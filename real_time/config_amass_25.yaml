@@ -1,0 +1,44 @@
+# AuxFormer real-time configuration for AMASS (SMPL, 25 fps)
+# Architecture parameters must match the training config used for the checkpoint.
+
+# Body model
+body_model_type: smpl
+
+# Temporal configuration
+past_length: 50
+future_length: 25
+framerate: 25
+
+# Model architecture
+nf: 96
+scale: 100
+mask_ratio: 0.3
+encoder_depth: 5
+decoder_depth: 1
+decoder_dim: 96
+mlp_dim: 64
+dim_per_head: 32
+same_head: false
+range_mask_ratio: false
+mlp_head: false
+mask_past: true
+mask_range: 50
+multi_output: true
+decoder_masking: false
+pred_all: false
+maskpred: false
+denoise: true
+noise_dev: 0.8
+part_noise: true
+denoise_mode: past
+part_noise_ratio: 0.4
+add_joint_token: true
+concat_vel: true
+only_recons_past: false
+add_residual: true
+regular_masking: false
+multi_same_head: false
+range_noise_dev: false
+
+# Checkpoint path (update to point to your trained .pth.tar checkpoint)
+ckpt: path/to/auxformer_amass_25_ckpt.pth.tar
