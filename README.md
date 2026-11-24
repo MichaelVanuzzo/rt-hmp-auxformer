@@ -53,4 +53,4 @@ If you use this real-time integration or the RT-HMP framework, please also cite:
 
 ## License & Attribution
 
-The upstream repository [MediaBrain-SJTU/AuxFormer](https://github.com/MediaBrain-SJTU/AuxFormer) does not specify an explicit open-source license file; `model/model.py` remains subject to the original authors' academic research terms. The real-time wrapper and configuration template under `real_time/` developed for RT-HMP are released by Michael Vanuzzo under the MIT License — see [real_time/LICENSE](real_time/LICENSE).
+The upstream repository [MediaBrain-SJTU/AuxFormer](https://github.com/MediaBrain-SJTU/AuxFormer) does not specify an explicit open-source license file; `model/model.py` remains subject to the original authors' academic research terms. The real-time wrapper and configuration template under `real_time/` developed for RT-HMP are released by Michael Vanuzzo under the MIT License (see [real_time/LICENSE](real_time/LICENSE)).
